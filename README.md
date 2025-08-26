@@ -5,7 +5,7 @@ This project applies machine learning to ~66,000 U.S. school-level records to pr
 
 ---
 
-👤 **Author:** Abdul Wajid, MD, PhD (Epidemiology & Data Science)  
+👤 **Author:** Abdul Wajid, MBBS,  MSc (Epidemiology & Biostatistics), PhD (Epidemiology)  
 📦 **Packaged:** August 2025  
 
 ---
@@ -49,3 +49,4 @@ This project applies machine learning to ~66,000 U.S. school-level records to pr
   Please download directly from Kaggle before running the notebook.
 
 ---
+
